@@ -32,7 +32,8 @@ export const useBasket = () => {
   });
 
   const installMutation = useMutation({
-    mutationFn: basketApi.install,
+    mutationFn: ({ items, password }: { items: Array<{ software_id: string; version?: string; installation_method?: string }>, password?: string }) =>
+      basketApi.install(items, password),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['basket'] });
       queryClient.invalidateQueries({ queryKey: ['software'] });

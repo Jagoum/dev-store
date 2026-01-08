@@ -18,6 +18,7 @@ export const SoftwareDetail: React.FC = () => {
   const uninstallMutation = useUninstallSoftware();
   const { add } = useBasket();
   const [selectedVersion, setSelectedVersion] = useState<string>();
+  const [password, setPassword] = useState('');
   const [showUninstallDialog, setShowUninstallDialog] = useState(false);
 
   if (isLoading) {
@@ -36,6 +37,7 @@ export const SoftwareDetail: React.FC = () => {
     installMutation.mutate({
       software_id: software.id,
       version: selectedVersion || software.latest_version,
+      password: password || undefined,
     });
   };
 
@@ -135,6 +137,21 @@ export const SoftwareDetail: React.FC = () => {
               />
             </div>
           )}
+
+            {!isInstalled && (
+              <div className="mb-6">
+                <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                  Sudo Password (optional, for installations requiring elevated privileges)
+                </label>
+                <input
+                  type="password"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  placeholder="Enter sudo password if required"
+                />
+              </div>
+            )}
 
             <div className="flex gap-3 mb-6">
               {!isInstalled ? (

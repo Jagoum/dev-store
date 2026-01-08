@@ -42,38 +42,44 @@ class InstallerService:
         """Get database connection"""
         return sqlite3.connect(self.db_path)
     
-    async def _run_command(self, command: List[str], sudo: bool = False) -> Tuple[bool, str, str]:
+    async def _run_command(self, command: List[str], sudo: bool = False, password: Optional[str] = None) -> Tuple[bool, str, str]:
         """Run a shell command asynchronously"""
         if sudo and platform.system() != "Windows":
-            command = ["sudo"] + command
+            command = ["sudo", "-S"] + command
         
         try:
             process = await asyncio.create_subprocess_exec(
                 *command,
                 stdout=asyncio.subprocess.PIPE,
-                stderr=asyncio.subprocess.PIPE
+                stderr=asyncio.subprocess.PIPE,
+                stdin=asyncio.subprocess.PIPE if password else None
             )
-            stdout, stderr = await process.communicate()
+            if password:
+                stdin_data = (password + '\n').encode()
+                stdout, stderr = await process.communicate(input=stdin_data)
+            else:
+                stdout, stderr = await process.communicate()
             success = process.returncode == 0
             return success, stdout.decode(), stderr.decode()
         except Exception as e:
             return False, "", str(e)
     
     async def install_via_package_manager(
-        self, 
-        package_name: str, 
-        package_manager: Optional[str] = None
+        self,
+        package_name: str,
+        package_manager: Optional[str] = None,
+        password: Optional[str] = None
     ) -> Tuple[bool, str]:
         """Install software using package manager"""
         if not package_manager:
             package_manager = platform_service.get_preferred_package_manager()
-        
+
         if not package_manager:
             return False, "No package manager available"
-        
+
         current_platform = platform_service.get_platform()
         command = []
-        
+
         if package_manager == "apt":
             command = ["apt-get", "install", "-y", package_name]
         elif package_manager == "snap":
@@ -88,8 +94,8 @@ class InstallerService:
             command = ["winget", "install", package_name, "--accept-package-agreements", "--accept-source-agreements"]
         else:
             return False, f"Unsupported package manager: {package_manager}"
-        
-        success, stdout, stderr = await self._run_command(command, sudo=(package_manager in ["apt", "snap", "flatpak"]))
+
+        success, stdout, stderr = await self._run_command(command, sudo=(package_manager in ["apt", "snap", "flatpak"]), password=password)
         
         if success:
             return True, stdout
@@ -99,7 +105,8 @@ class InstallerService:
     async def uninstall_via_package_manager(
         self,
         package_name: str,
-        package_manager: Optional[str] = None
+        package_manager: Optional[str] = None,
+        password: Optional[str] = None
     ) -> Tuple[bool, str]:
         """Uninstall software using package manager"""
         if not package_manager:

@@ -52,6 +52,7 @@ export interface InstallRequest {
   software_id: string;
   version?: string;
   installation_method?: string;
+  password?: string;
 }
 
 // Software API
@@ -79,7 +80,7 @@ export const softwareApi = {
 // Install API
 export const installApi = {
   install: async (request: InstallRequest) => {
-    const response = await api.post('/install', request);
+    const response = await api.post('/install', { ...request });
     return response.data;
   },
 
@@ -118,8 +119,8 @@ export const basketApi = {
     return response.data;
   },
 
-  install: async (items: Array<{ software_id: string; version?: string; installation_method?: string }>) => {
-    const response = await api.post('/basket/install', { items });
+  install: async (items: Array<{ software_id: string; version?: string; installation_method?: string }>, password?: string) => {
+    const response = await api.post('/basket/install', { items, password });
     return response.data;
   },
 

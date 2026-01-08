@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiShoppingCart, FiTrash2, FiDownload, FiFileText } from 'react-icons/fi';
+import { FiShoppingCart, FiTrash2, FiDownload, FiFileText, FiCopy } from 'react-icons/fi';
 import { useBasket } from '../hooks/useBasket';
 import { BasketItem } from './BasketItem';
 
@@ -17,13 +17,14 @@ export const Basket: React.FC = () => {
     scriptResult,
   } = useBasket();
   const [showScriptDialog, setShowScriptDialog] = useState(false);
+  const [password, setPassword] = useState('');
 
   const handleInstall = () => {
     const basketItems = items.map((item) => ({
       software_id: item.software_id,
       version: item.version === 'latest' ? undefined : item.version,
     }));
-    install(basketItems);
+    install({ items: basketItems, password });
   };
 
   const handleGenerateScript = () => {
@@ -52,6 +53,12 @@ export const Basket: React.FC = () => {
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
     setShowScriptDialog(false);
+  };
+
+  const handleCopyScript = () => {
+    if (!scriptResult) return;
+    navigator.clipboard.writeText(scriptResult.script);
+    // You could add a toast notification here
   };
 
   if (items.length === 0) {
@@ -86,7 +93,7 @@ export const Basket: React.FC = () => {
           Basket ({items.length})
         </h2>
         <motion.button
-          onClick={clear}
+          onClick={() => clear()}
           className="text-sm text-red-600 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300 transition-colors flex items-center gap-1"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
@@ -122,6 +129,19 @@ export const Basket: React.FC = () => {
           </p>
         </motion.div>
       )}
+
+      <div className="mb-4">
+        <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+          Sudo Password (optional, for installations requiring elevated privileges)
+        </label>
+        <input
+          type="password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+          placeholder="Enter sudo password if required"
+        />
+      </div>
 
       <div className="flex gap-3">
         <motion.button

@@ -81,6 +81,7 @@ class InstallRequest(BaseModel):
     software_id: str
     version: Optional[str] = None
     installation_method: Optional[InstallationMethod] = None
+    password: Optional[str] = None
 
 
 class UninstallRequest(BaseModel):
@@ -90,6 +91,7 @@ class UninstallRequest(BaseModel):
 
 class BatchInstallRequest(BaseModel):
     items: List[BasketItem]
+    password: Optional[str] = None
 
 
 class ScriptGenerationRequest(BaseModel):

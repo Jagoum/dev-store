@@ -3,7 +3,7 @@ from typing import List
 import json
 from pathlib import Path
 from app.config.settings import settings
-from app.models.software import InstallRequest, UninstallRequest, InstalledSoftware
+from app.models.software import InstallRequest, UninstallRequest, InstalledSoftware, InstallationMethod
 from app.services.installer import installer_service
 from app.services.platform import platform_service
 from app.services.github import github_service
@@ -69,7 +69,7 @@ async def install_software(request: InstallRequest):
     # Determine installation method
     installation_method = request.installation_method
     if not installation_method:
-        installation_method = config.get("method", "package_manager")
+        installation_method = InstallationMethod(config.get("method", "package_manager"))
     
     success = False
     message = ""
@@ -84,7 +84,7 @@ async def install_software(request: InstallRequest):
                 detail="Package name not specified for package manager installation"
             )
         
-        success, message = await installer_service.install_via_package_manager(package_name)
+        success, message = await installer_service.install_via_package_manager(package_name, password=request.password)
     
     elif installation_method == "direct":
         download_url = config.get("download_url")

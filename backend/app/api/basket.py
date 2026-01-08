@@ -3,7 +3,7 @@ from typing import List, Dict
 import json
 from pathlib import Path
 from app.config.settings import settings
-from app.models.software import BasketItem, BatchInstallRequest, ScriptGenerationRequest
+from app.models.software import BasketItem, BatchInstallRequest, ScriptGenerationRequest, InstallationMethod
 from app.services.installer import installer_service
 from app.services.script_generator import script_generator
 from app.services.platform import platform_service
@@ -131,7 +131,8 @@ async def install_basket(request: BatchInstallRequest):
             # Determine installation method
             installation_method = item.installation_method
             if not installation_method:
-                installation_method = InstallationMethod(config.get("method", "package_manager"))
+                method_str = config.get("method", "package_manager")
+                installation_method = InstallationMethod(method_str)
             
             success = False
             message = ""
@@ -145,7 +146,7 @@ async def install_basket(request: BatchInstallRequest):
                         status_code=400,
                         detail="Package name not specified for package manager installation"
                     )
-                success, message = await installer_service.install_via_package_manager(package_name)
+                success, message = await installer_service.install_via_package_manager(package_name, password=request.password)
             
             elif installation_method == InstallationMethod.DIRECT:
                 download_url = config.get("download_url")
