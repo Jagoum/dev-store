@@ -1,0 +1,947 @@
+{
+  "nodejs": {
+    "name": "Node.js",
+    "description": "JavaScript runtime built on Chrome's V8 JavaScript engine",
+    "category": "web_dev",
+    "homepage_url": "https://nodejs.org/",
+    "github_repo": "nodejs/node",
+    "latest_version": "20.10.0",
+    "tags": ["javascript", "runtime", "web"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "nodejs"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "node"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "nodejs"
+    }
+  },
+  "docker": {
+    "name": "Docker",
+    "description": "Platform for developing, shipping, and running applications in containers",
+    "category": "devops",
+    "homepage_url": "https://www.docker.com/",
+    "github_repo": "docker/docker-ce",
+    "latest_version": "24.0.7",
+    "tags": ["containers", "devops", "deployment"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "docker.io"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "docker"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "docker-desktop"
+    }
+  },
+  "git": {
+    "name": "Git",
+    "description": "Distributed version control system",
+    "category": "tools",
+    "homepage_url": "https://git-scm.com/",
+    "github_repo": "git/git",
+    "latest_version": "2.43.0",
+    "tags": ["version-control", "vcs", "scm"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "git"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "git"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "git"
+    }
+  },
+  "python": {
+    "name": "Python",
+    "description": "High-level programming language",
+    "category": "data_science",
+    "homepage_url": "https://www.python.org/",
+    "github_repo": "python/cpython",
+    "latest_version": "3.12.0",
+    "tags": ["programming", "language", "data-science"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "python"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "python"
+    }
+  },
+  "vscode": {
+    "name": "Visual Studio Code",
+    "description": "Lightweight but powerful source code editor",
+    "category": "tools",
+    "homepage_url": "https://code.visualstudio.com/",
+    "github_repo": "microsoft/vscode",
+    "latest_version": "1.85.0",
+    "tags": ["editor", "ide", "development"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "code"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "visual-studio-code"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "vscode"
+    }
+  },
+  "postgresql": {
+    "name": "PostgreSQL",
+    "description": "Advanced open-source relational database",
+    "category": "web_dev",
+    "homepage_url": "https://www.postgresql.org/",
+    "github_repo": "postgres/postgres",
+    "latest_version": "16.1",
+    "tags": ["database", "sql", "rdbms"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "postgresql"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "postgresql"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "postgresql"
+    }
+  },
+  "redis": {
+    "name": "Redis",
+    "description": "In-memory data structure store",
+    "category": "web_dev",
+    "homepage_url": "https://redis.io/",
+    "github_repo": "redis/redis",
+    "latest_version": "7.2.3",
+    "tags": ["database", "cache", "nosql"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "redis-server"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "redis"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "redis-64"
+    }
+  },
+  "mongodb": {
+    "name": "MongoDB",
+    "description": "NoSQL document database",
+    "category": "web_dev",
+    "homepage_url": "https://www.mongodb.com/",
+    "github_repo": "mongodb/mongo",
+    "latest_version": "7.0.4",
+    "tags": ["database", "nosql", "document"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "mongodb"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "mongodb-community"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "mongodb"
+    }
+  },
+  "react": {
+    "name": "React",
+    "description": "JavaScript library for building user interfaces",
+    "category": "web_dev",
+    "homepage_url": "https://react.dev/",
+    "github_repo": "facebook/react",
+    "latest_version": "18.2.0",
+    "tags": ["javascript", "framework", "ui", "frontend"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "vue": {
+    "name": "Vue.js",
+    "description": "Progressive JavaScript framework for building UIs",
+    "category": "web_dev",
+    "homepage_url": "https://vuejs.org/",
+    "github_repo": "vuejs/core",
+    "latest_version": "3.3.4",
+    "tags": ["javascript", "framework", "ui", "frontend"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "angular": {
+    "name": "Angular",
+    "description": "Platform and framework for building single-page client applications",
+    "category": "web_dev",
+    "homepage_url": "https://angular.io/",
+    "github_repo": "angular/angular",
+    "latest_version": "17.0.0",
+    "tags": ["typescript", "framework", "ui", "frontend"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "nextjs": {
+    "name": "Next.js",
+    "description": "React framework for production with server-side rendering",
+    "category": "web_dev",
+    "homepage_url": "https://nextjs.org/",
+    "github_repo": "vercel/next.js",
+    "latest_version": "14.0.0",
+    "tags": ["react", "framework", "ssr", "fullstack"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "django": {
+    "name": "Django",
+    "description": "High-level Python web framework",
+    "category": "web_dev",
+    "homepage_url": "https://www.djangoproject.com/",
+    "github_repo": "django/django",
+    "latest_version": "4.2.7",
+    "tags": ["python", "framework", "backend", "web"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-django"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "django"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "django"
+    }
+  },
+  "flask": {
+    "name": "Flask",
+    "description": "Lightweight Python web framework",
+    "category": "web_dev",
+    "homepage_url": "https://flask.palletsprojects.com/",
+    "github_repo": "pallets/flask",
+    "latest_version": "3.0.0",
+    "tags": ["python", "framework", "backend", "web"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-flask"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "flask"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "flask"
+    }
+  },
+  "react-native": {
+    "name": "React Native",
+    "description": "Framework for building native apps using React",
+    "category": "mobile_dev",
+    "homepage_url": "https://reactnative.dev/",
+    "github_repo": "facebook/react-native",
+    "latest_version": "0.72.0",
+    "tags": ["react", "mobile", "ios", "android", "framework"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "flutter": {
+    "name": "Flutter",
+    "description": "UI toolkit for building natively compiled applications",
+    "category": "mobile_dev",
+    "homepage_url": "https://flutter.dev/",
+    "github_repo": "flutter/flutter",
+    "latest_version": "3.16.0",
+    "tags": ["dart", "mobile", "ios", "android", "framework"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "flutter"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "flutter"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "flutter"
+    }
+  },
+  "kubernetes": {
+    "name": "Kubernetes",
+    "description": "Container orchestration platform",
+    "category": "devops",
+    "homepage_url": "https://kubernetes.io/",
+    "github_repo": "kubernetes/kubernetes",
+    "latest_version": "1.29.0",
+    "tags": ["containers", "orchestration", "devops", "cloud"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "kubectl"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "kubectl"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "kubernetes-cli"
+    }
+  },
+  "terraform": {
+    "name": "Terraform",
+    "description": "Infrastructure as code tool",
+    "category": "devops",
+    "homepage_url": "https://www.terraform.io/",
+    "github_repo": "hashicorp/terraform",
+    "latest_version": "1.6.0",
+    "tags": ["iac", "infrastructure", "devops", "cloud"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "terraform"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "terraform"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "terraform"
+    }
+  },
+  "jupyter": {
+    "name": "Jupyter",
+    "description": "Interactive computing environment for notebooks",
+    "category": "data_science",
+    "homepage_url": "https://jupyter.org/",
+    "github_repo": "jupyter/notebook",
+    "latest_version": "7.0.0",
+    "tags": ["notebook", "data-science", "python", "interactive"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "jupyter"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "jupyter"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "jupyter"
+    }
+  },
+  "tensorflow": {
+    "name": "TensorFlow",
+    "description": "Machine learning framework",
+    "category": "data_science",
+    "homepage_url": "https://www.tensorflow.org/",
+    "github_repo": "tensorflow/tensorflow",
+    "latest_version": "2.15.0",
+    "tags": ["ml", "ai", "deep-learning", "neural-networks"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-tensorflow"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "tensorflow"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "tensorflow"
+    }
+  },
+  "unity": {
+    "name": "Unity",
+    "description": "Cross-platform game engine",
+    "category": "game_dev",
+    "homepage_url": "https://unity.com/",
+    "github_repo": "Unity-Technologies/UnityCsReference",
+    "latest_version": "2023.2.0",
+    "tags": ["game-engine", "3d", "gamedev", "unity"],
+    "linux_config": {
+      "method": "direct",
+      "download_url": "https://unity.com/download"
+    },
+    "macos_config": {
+      "method": "direct",
+      "download_url": "https://unity.com/download"
+    },
+    "windows_config": {
+      "method": "direct",
+      "download_url": "https://unity.com/download"
+    }
+  },
+  "electron": {
+    "name": "Electron",
+    "description": "Build cross-platform desktop apps with web technologies",
+    "category": "desktop_dev",
+    "homepage_url": "https://www.electronjs.org/",
+    "github_repo": "electron/electron",
+    "latest_version": "28.0.0",
+    "tags": ["desktop", "electron", "web", "cross-platform"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "github-cli": {
+    "name": "GitHub CLI",
+    "description": "Command-line interface for GitHub",
+    "category": "tools",
+    "homepage_url": "https://cli.github.com/",
+    "github_repo": "cli/cli",
+    "latest_version": "2.40.0",
+    "tags": ["github", "cli", "git", "tools"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "gh"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "gh"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "gh"
+    }
+  },
+  "postman": {
+    "name": "Postman",
+    "description": "API development and testing tool",
+    "category": "tools",
+    "homepage_url": "https://www.postman.com/",
+    "github_repo": "postmanlabs/postman-app-support",
+    "latest_version": "10.20.0",
+    "tags": ["api", "testing", "http", "rest"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "postman"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "postman"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "postman"
+    }
+  },
+  "express": {
+    "name": "Express.js",
+    "description": "Fast, unopinionated, minimalist web framework for Node.js",
+    "category": "web_dev",
+    "homepage_url": "https://expressjs.com/",
+    "github_repo": "expressjs/express",
+    "latest_version": "4.18.2",
+    "tags": ["nodejs", "framework", "backend", "web"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "nginx": {
+    "name": "Nginx",
+    "description": "High-performance HTTP server and reverse proxy",
+    "category": "web_dev",
+    "homepage_url": "https://nginx.org/",
+    "github_repo": "nginx/nginx",
+    "latest_version": "1.25.3",
+    "tags": ["web-server", "reverse-proxy", "http"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "nginx"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "nginx"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "nginx"
+    }
+  },
+  "apache": {
+    "name": "Apache HTTP Server",
+    "description": "Open-source HTTP server for modern operating systems",
+    "category": "web_dev",
+    "homepage_url": "https://httpd.apache.org/",
+    "github_repo": "apache/httpd",
+    "latest_version": "2.4.58",
+    "tags": ["web-server", "http", "apache"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "apache2"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "httpd"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "apache-httpd"
+    }
+  },
+  "ansible": {
+    "name": "Ansible",
+    "description": "Simple IT automation tool",
+    "category": "devops",
+    "homepage_url": "https://www.ansible.com/",
+    "github_repo": "ansible/ansible",
+    "latest_version": "2.16.0",
+    "tags": ["automation", "devops", "configuration-management"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "ansible"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "ansible"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "ansible"
+    }
+  },
+  "jenkins": {
+    "name": "Jenkins",
+    "description": "Open-source automation server",
+    "category": "devops",
+    "homepage_url": "https://www.jenkins.io/",
+    "github_repo": "jenkinsci/jenkins",
+    "latest_version": "2.414",
+    "tags": ["ci-cd", "automation", "devops"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "jenkins"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "jenkins"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "jenkins"
+    }
+  },
+  "prometheus": {
+    "name": "Prometheus",
+    "description": "Monitoring and alerting toolkit",
+    "category": "devops",
+    "homepage_url": "https://prometheus.io/",
+    "github_repo": "prometheus/prometheus",
+    "latest_version": "2.48.0",
+    "tags": ["monitoring", "alerting", "metrics", "devops"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "prometheus"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "prometheus"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "prometheus"
+    }
+  },
+  "docker-compose": {
+    "name": "Docker Compose",
+    "description": "Tool for defining and running multi-container Docker applications",
+    "category": "tools",
+    "homepage_url": "https://docs.docker.com/compose/",
+    "github_repo": "docker/compose",
+    "latest_version": "2.23.3",
+    "tags": ["docker", "containers", "orchestration"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "docker-compose"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "docker-compose"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "docker-compose"
+    }
+  },
+  "slack": {
+    "name": "Slack",
+    "description": "Team communication platform",
+    "category": "tools",
+    "homepage_url": "https://slack.com/",
+    "github_repo": "slackapi/slack-api-docs",
+    "latest_version": "4.36.0",
+    "tags": ["communication", "team", "chat"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "slack-desktop"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "slack"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "slack"
+    }
+  },
+  "figma": {
+    "name": "Figma",
+    "description": "Collaborative interface design tool",
+    "category": "tools",
+    "homepage_url": "https://www.figma.com/",
+    "github_repo": "figma/figma-api-demo",
+    "latest_version": "1.0.0",
+    "tags": ["design", "ui", "collaboration"],
+    "linux_config": {
+      "method": "direct",
+      "download_url": "https://www.figma.com/downloads/"
+    },
+    "macos_config": {
+      "method": "direct",
+      "download_url": "https://www.figma.com/downloads/"
+    },
+    "windows_config": {
+      "method": "direct",
+      "download_url": "https://www.figma.com/downloads/"
+    }
+  },
+  "pandas": {
+    "name": "Pandas",
+    "description": "Data manipulation and analysis library for Python",
+    "category": "data_science",
+    "homepage_url": "https://pandas.pydata.org/",
+    "github_repo": "pandas-dev/pandas",
+    "latest_version": "2.1.4",
+    "tags": ["python", "data-analysis", "dataframe"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-pandas"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "pandas"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "pandas"
+    }
+  },
+  "numpy": {
+    "name": "NumPy",
+    "description": "Fundamental package for array computing in Python",
+    "category": "data_science",
+    "homepage_url": "https://numpy.org/",
+    "github_repo": "numpy/numpy",
+    "latest_version": "1.26.0",
+    "tags": ["python", "array", "scientific-computing"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-numpy"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "numpy"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "numpy"
+    }
+  },
+  "matplotlib": {
+    "name": "Matplotlib",
+    "description": "Plotting library for Python",
+    "category": "data_science",
+    "homepage_url": "https://matplotlib.org/",
+    "github_repo": "matplotlib/matplotlib",
+    "latest_version": "3.8.2",
+    "tags": ["python", "plotting", "visualization"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "python3-matplotlib"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "matplotlib"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "matplotlib"
+    }
+  },
+  "ionic": {
+    "name": "Ionic",
+    "description": "Open-source UI toolkit for building mobile and desktop apps",
+    "category": "mobile_dev",
+    "homepage_url": "https://ionicframework.com/",
+    "github_repo": "ionic-team/ionic-framework",
+    "latest_version": "7.6.0",
+    "tags": ["mobile", "hybrid", "ui", "framework"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "cordova": {
+    "name": "Apache Cordova",
+    "description": "Mobile application development framework",
+    "category": "mobile_dev",
+    "homepage_url": "https://cordova.apache.org/",
+    "github_repo": "apache/cordova",
+    "latest_version": "12.0.0",
+    "tags": ["mobile", "hybrid", "apache", "framework"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "xcode": {
+    "name": "Xcode",
+    "description": "Integrated development environment for macOS",
+    "category": "mobile_dev",
+    "homepage_url": "https://developer.apple.com/xcode/",
+    "github_repo": "apple/swift",
+    "latest_version": "15.0",
+    "tags": ["ios", "macos", "ide", "apple"],
+    "linux_config": {
+      "method": "direct",
+      "download_url": "https://developer.apple.com/xcode/"
+    },
+    "macos_config": {
+      "method": "direct",
+      "download_url": "https://developer.apple.com/xcode/"
+    },
+    "windows_config": {
+      "method": "direct",
+      "download_url": "https://developer.apple.com/xcode/"
+    }
+  },
+  "unreal-engine": {
+    "name": "Unreal Engine",
+    "description": "Open-source 3D creation tool",
+    "category": "game_dev",
+    "homepage_url": "https://www.unrealengine.com/",
+    "github_repo": "EpicGames/UnrealEngine",
+    "latest_version": "5.3.0",
+    "tags": ["game-engine", "3d", "unreal"],
+    "linux_config": {
+      "method": "direct",
+      "download_url": "https://www.unrealengine.com/download"
+    },
+    "macos_config": {
+      "method": "direct",
+      "download_url": "https://www.unrealengine.com/download"
+    },
+    "windows_config": {
+      "method": "direct",
+      "download_url": "https://www.unrealengine.com/download"
+    }
+  },
+  "godot": {
+    "name": "Godot",
+    "description": "Open-source game engine",
+    "category": "game_dev",
+    "homepage_url": "https://godotengine.org/",
+    "github_repo": "godotengine/godot",
+    "latest_version": "4.2.0",
+    "tags": ["game-engine", "open-source", "2d", "3d"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "godot"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "godot"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "godot"
+    }
+  },
+  "blender": {
+    "name": "Blender",
+    "description": "Free and open-source 3D creation suite",
+    "category": "game_dev",
+    "homepage_url": "https://www.blender.org/",
+    "github_repo": "blender/blender",
+    "latest_version": "4.0.0",
+    "tags": ["3d", "modeling", "animation", "open-source"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "blender"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "blender"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "blender"
+    }
+  },
+  "tauri": {
+    "name": "Tauri",
+    "description": "Build smaller, faster, and more secure desktop applications with a web frontend",
+    "category": "desktop_dev",
+    "homepage_url": "https://tauri.app/",
+    "github_repo": "tauri-apps/tauri",
+    "latest_version": "1.5.0",
+    "tags": ["desktop", "rust", "web", "secure"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "npm"
+    }
+  },
+  "qt": {
+    "name": "Qt",
+    "description": "Cross-platform application development framework",
+    "category": "desktop_dev",
+    "homepage_url": "https://www.qt.io/",
+    "github_repo": "qt/qtbase",
+    "latest_version": "6.6.0",
+    "tags": ["c++", "gui", "cross-platform"],
+    "linux_config": {
+      "method": "package_manager",
+      "package_name": "qt6-base-dev"
+    },
+    "macos_config": {
+      "method": "package_manager",
+      "package_name": "qt"
+    },
+    "windows_config": {
+      "method": "package_manager",
+      "package_name": "qt"
+    }
+  },
+  "wpf": {
+    "name": "Windows Presentation Foundation",
+    "description": "UI framework for building Windows desktop applications",
+    "category": "desktop_dev",
+    "homepage_url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/",
+    "github_repo": "dotnet/wpf",
+    "latest_version": "8.0.0",
+    "tags": ["windows", "desktop", ".net", "ui"],
+    "linux_config": {
+      "method": "direct",
+      "download_url": "https://dotnet.microsoft.com/download"
+    },
+    "macos_config": {
+      "method": "direct",
+      "download_url": "https://dotnet.microsoft.com/download"
+    },
+    "windows_config": {
+      "method": "direct",
+      "download_url": "https://dotnet.microsoft.com/download"
+    }
+  }
+}

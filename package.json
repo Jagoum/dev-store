@@ -1,0 +1,26 @@
+{
+  "name": "dev-store",
+  "version": "0.1.0",
+  "description": "Developer Store - A tool for discovering and installing developer software",
+  "private": true,
+  "scripts": {
+    "install:backend": "cd backend && python3 -m venv venv && ./venv/bin/pip install -r requirements.txt",
+    "install:frontend": "cd frontend && npm install",
+    "install:electron": "cd electron && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend && npm run install:electron",
+    "dev:backend": "cd backend && ./venv/bin/uvicorn app.main:app --reload --host 0.0.0.0 --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:electron": "cd electron && NODE_ENV=development npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "build": "npm run build:frontend"
+  },
+  "keywords": [
+    "developer",
+    "store",
+    "software",
+    "package-manager",
+    "electron"
+  ],
+  "author": "Richemond Jagoum",
+  "license": "MIT"
+}
